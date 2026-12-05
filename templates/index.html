@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Number Guessing Game</h1>
+
+    <p>Guess a number between 1 and 100</p>
+
+    <form method="POST">
+        <input type="number" name="guess"
+               min="1" max="100" required
+               placeholder="Enter your guess">
+
+        <button type="submit">Submit Guess</button>
+    </form>
+
+    <h3>{{ message }}</h3>
+
+    <p>Attempts: {{ attempts }}</p>
+
+    <a href="/restart">
+        <button type="button">Restart Game</button>
+    </a>
+</div>
+
+</body>
+</html>
